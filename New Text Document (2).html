@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BYTE BRANDING | Terminal v2.06 - Robotics Division</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@300;700&display=swap" rel="stylesheet">
+    <style>
+        :root { --hazard: #facc15; --clinical: #00f2ff; --frame: #1a1a1a; }
+        body { background-color: #000; color: #fff; font-family: 'JetBrains Mono', monospace; }
+        
+        /* Physical Frame Effect */
+        .industrial-frame {
+            border: 2px solid var(--frame);
+            background: linear-gradient(145deg, #0a0a0a, #050505);
+            box-shadow: inset 0 0 20px rgba(0,0,0,0.8);
+            position: relative;
+        }
+        
+        /* Clicking Effect - Physical Feedback */
+        .industrial-frame:active {
+            transform: scale(0.98);
+            border-color: var(--clinical);
+        }
+
+        .status-light {
+            width: 10px; height: 10px; border-radius: 50%;
+            background: var(--clinical);
+            box-shadow: 0 0 10px var(--clinical);
+            animation: blink 2s infinite;
+        }
+
+        @keyframes blink { 0%, 100% { opacity: 1; } 50% { opacity: 0.3; } }
+        
+        .scanline {
+            width: 100%; height: 2px; background: rgba(0, 242, 255, 0.1);
+            position: absolute; top: 0; animation: scan 4s linear infinite;
+        }
+        @keyframes scan { 0% { top: 0; } 100% { top: 100%; } }
+    </style>
+</head>
+<body class="p-4 md:p-10">
+
+    <nav class="max-w-7xl mx-auto flex justify-between items-center mb-10 border-b border-white/10 pb-4">
+        <div class="flex items-center gap-6">
+            <span class="text-xs font-black tracking-tighter">BYTE_BRANDING // SYSTEM_LOG</span>
+            <span class="text-[10px] text-gray-500">ENCRYPTION: AES-256</span>
+        </div>
+        <div class="text-[10px] text-cyan-400 font-bold">OPERATIONAL_MODE: CLINICAL_ROBOTICS</div>
+    </nav>
+
+    <main class="max-w-7xl mx-auto grid grid-cols-12 gap-6">
+
+        <div class="industrial-frame col-span-12 md:col-span-8 p-10 overflow-hidden">
+            <div class="scanline"></div>
+            <div class="flex justify-between mb-8">
+                <span class="text-[10px] text-cyan-500 font-bold tracking-widest">MODULE_01: CORE_IDENTITY</span>
+                <span class="text-[10px] text-gray-600">SERIAL: BB-7700-DX</span>
+            </div>
+            <h1 class="text-5xl font-bold mb-6 italic tracking-tighter">BIO-BYTE <span class="text-cyan-500">v1.0</span></h1>
+            <p class="text-gray-400 text-sm leading-relaxed mb-8 max-w-xl">
+                Integrated Branding for **Humanoid Surgical Units**. We engineer the visual shell to withstand high-stress ICU environments while maintaining 98.4% patient-trust ratings through **Sub-Dermal Aesthetic Mapping.**
+            </p>
+            <div class="grid grid-cols-3 gap-4 border-t border-white/10 pt-8">
+                <div>
+                    <span class="block text-xs text-gray-600 mb-1 uppercase">Torque Profile</span>
+                    <span class="text-sm font-bold">Safe-Motion Logic</span>
+                </div>
+                <div>
+                    <span class="block text-xs text-gray-600 mb-1 uppercase">UI Latency</span>
+                    <span class="text-sm font-bold">&lt; 1ms Clinical</span>
+                </div>
+                <div>
+                    <span class="block text-xs text-gray-600 mb-1 uppercase">Compliance</span>
+                    <span class="text-sm font-bold">ISO 13485</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="industrial-frame col-span-12 md:col-span-4 p-10 flex flex-col justify-between">
+            <div class="status-light"></div>
+            <div>
+                <span class="text-4xl font-bold text-white tracking-tighter">$12.4M</span>
+                <p class="text-[10px] text-gray-500 mt-2 uppercase tracking-widest leading-tight">Capital infusion secured <br> via Byte-Identity Protocol</p>
+            </div>
+            <div class="mt-8 pt-6 border-t border-white/5">
+                <div class="w-full bg-gray-900 h-1 mb-2"><div class="bg-cyan-500 h-full w-[85%]"></div></div>
+                <span class="text-[9px] text-gray-600 uppercase font-bold">Investor Confidence Index</span>
+            </div>
+        </div>
+
+        <div class="industrial-frame col-span-12 md:col-span-4 p-8 cursor-pointer">
+            <span class="text-[10px] text-yellow-500 font-bold tracking-widest mb-4 block">SPEC_DATA: KINESIOLOGY</span>
+            <h3 class="text-lg font-bold mb-4">Anatomical Branding</h3>
+            <p class="text-[11px] text-gray-500 leading-relaxed mb-6">
+                We design the **Physical Shell** of humanoid robots. Our branding covers joint-gap tolerances and actuator housing colors to prevent "Uncanny Valley" triggers in medical staff.
+            </p>
+            <div class="bg-black/50 p-4 rounded border border-white/5 font-mono text-[9px] text-cyan-700 uppercase">
+                // Joint_Articulation_Safety: 100% <br>
+                // Visual_Harmonics: Optimized
+            </div>
+        </div>
+
+        <div class="industrial-frame col-span-12 md:col-span-4 p-8 cursor-pointer">
+            <span class="text-[10px] text-cyan-500 font-bold tracking-widest mb-4 block">SPEC_DATA: PATHOLOGY</span>
+            <h3 class="text-lg font-bold mb-4">Sterile Visual Systems</h3>
+            <p class="text-[11px] text-gray-500 leading-relaxed mb-6">
+                Brand palettes engineered for **Bio-compatibility**. We ensure robot colors do not interfere with medical diagnostics (e.g., color-bleed on human skin during surgery).
+            </p>
+            <ul class="text-[9px] text-gray-600 uppercase font-bold space-y-2">
+                <li>> Non-Reflective Cladding</li>
+                <li>> Chemical-Resistant Inks</li>
+            </ul>
+        </div>
+
+        <div class="industrial-frame col-span-12 md:col-span-4 p-8 bg-cyan-900/10 border-cyan-500/50 flex flex-col justify-between">
+            <h3 class="text-xl font-bold italic tracking-tighter">INITIATE <br> DEPLOYMENT</h3>
+            <div class="mt-4">
+                <p class="text-[10px] text-gray-400 mb-6">Direct secure channel to the Founder of Byte Branding Robotics Division.</p>
+                <a href="mailto:bytebrandingcustomercare@gmail.com" class="block w-full text-center py-4 bg-cyan-500 text-black font-black text-xs uppercase tracking-[0.2em] hover:bg-white transition shadow-lg shadow-cyan-500/20">
+                    Send Signal
+                </a>
+            </div>
+        </div>
+
+    </main>
+
+    <footer class="max-w-7xl mx-auto mt-20 flex flex-col md:flex-row justify-between items-center text-[9px] text-gray-600 uppercase tracking-[0.5em] gap-8">
+        <span>Byte Branding // Est. 2026 // Robotics Identity Lab</span>
+        <div class="flex gap-10">
+            <span>Lat: 34.0522° N</span>
+            <span>Long: 118.2437° W</span>
+        </div>
+        <span class="text-cyan-900">Encrypted Terminal 01-A</span>
+    </footer>
+
+</body>
+</html>
